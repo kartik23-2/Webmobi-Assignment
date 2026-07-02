@@ -1,0 +1,15 @@
+{
+    "num_processed_samples": 30,
+    "raw_wer": 1.0018214936247722,
+    "raw_cer": 0.8278438030560271,
+    "normalized_wer": 0.11475409836065574,
+    "normalized_cer": 0.05207624234172907,
+    "latency_stats": {
+        "mean_seconds": 1.1693824847539267,
+        "std_seconds": 0.4699370116863944,
+        "median_seconds": 0.9995605945587158,
+        "min_seconds": 0.6381447315216064,
+        "max_seconds": 3.028953790664673,
+        "total_seconds": 35.0814745426178
+    }
+}
